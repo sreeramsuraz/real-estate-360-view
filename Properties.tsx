@@ -83,7 +83,7 @@ function Card({ h }: { h: Property }) {
           <Picture id={h.photos[0]} />
         </Link>
         {(h.project === "horizon" || h.project === "grove") && (
-          <Launch project={h.project} className="cardTour" />
+          <Launch project={h.project} slug={h.slug} className="cardTour" />
         )}
       </div>
       <div className="cardCopy">

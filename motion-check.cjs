@@ -3,7 +3,7 @@
   sharp = require("sharp");
 (async () => {
   const b = await chromium.launch({
-    ...(process.env.BROWSER_PATH ? {executablePath:process.env.BROWSER_PATH} : {channel:"msedge"}),
+    channel: "msedge",
     args: ["--enable-unsafe-swiftshader"],
   });
   const s = await (

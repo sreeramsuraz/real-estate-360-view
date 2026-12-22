@@ -70,12 +70,6 @@ const { chromium } = require("playwright"),
     await path("properties?q=terrace&view=list");
     assert.equal(await p.inputValue("input[type=search]"), "terrace");
     await click(".cardTour");
-    await path("tour/horizon");
-    await click(".av-photo polygon:nth-of-type(2)");
-    await path("tour/horizon/B");
-    await click('.av-levels button[aria-label="Floor 8"]');
-    await path("tour/horizon/B/8");
-    await click(".av-options button");
     await path("tour/horizon/B/8/1");
     await click(".av-primary");
     assert.match(await p.inputValue('[name="Tour selection"]'), /B–801/);
