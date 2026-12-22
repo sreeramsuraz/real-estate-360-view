@@ -86,8 +86,8 @@ const { chromium } = require("playwright"),
       assert.match(await p.innerText("pre"), /Grove/);
       await click('nav a[href="#/gallery"]');
       await click(".tabs button:nth-child(2)");
-      assert.equal(await p.locator(".folio-grid button").count(), 2);
-      await click(".folio-grid button");
+      assert.equal(await p.locator(".galleryGrid button").count(), 2);
+      await click(".galleryGrid button");
       await p.keyboard.press("ArrowRight");
       await p.keyboard.press("Escape");
       assert.equal(await p.locator("dialog[open]").count(), 0);
@@ -142,8 +142,8 @@ const { chromium } = require("playwright"),
       assert.match(await p.innerText(".display h3"), /Grove/);
       await p.setViewportSize({ width: 390, height: 844 });
       await go("gallery");
-      await click(".folio-grid button");
-      await p.locator(".folio-viewer").evaluate((target) => {
+      await click(".galleryGrid button");
+      await p.locator(".viewer").evaluate((target) => {
         for (const [type, x] of [
           ["touchstart", 300],
           ["touchend", 50],
@@ -163,7 +163,7 @@ const { chromium } = require("playwright"),
           );
         }
       });
-      assert.match(await p.innerText(".folio-viewer"), /sheltered/);
+      assert.match(await p.innerText(".viewer"), /sheltered/);
       console.log("errors", errors);
       assert.equal(errors.length, 0);
     } finally {

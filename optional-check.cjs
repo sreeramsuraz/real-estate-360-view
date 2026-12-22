@@ -1,7 +1,7 @@
 ﻿const { chromium } = require("playwright"),
   sharp = require("sharp");
 (async () => {
-  const b = await chromium.launch({ ...(process.env.BROWSER_PATH ? {executablePath:process.env.BROWSER_PATH} : {channel:"msedge"}) });
+  const b = await chromium.launch({ channel: "msedge" });
   try {
     const p = await b.newPage({
       ignoreHTTPSErrors: true,

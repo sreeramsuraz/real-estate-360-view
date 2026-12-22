@@ -38,7 +38,6 @@ import "@fontsource/cormorant-garamond/latin-600.css";
 import "@fontsource/cormorant-garamond/latin-500.css";
 import "@fontsource/cormorant-garamond/latin-500-italic.css";
 import "./premium.css";
-import GalleryPage from "./GalleryPage";
 const links = [
   ["/", "Home"],
   ["/properties", "Properties"],
@@ -1155,7 +1154,7 @@ function App() {
             path="/properties/:propertySlug"
             element={<PropertyDetail missing={<Missing />} />}
           />
-          <Route path="/gallery" element={<GalleryPage />} />
+          <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
           <Route
             path="/privacy"

@@ -47,7 +47,7 @@ After npm run build, run node property-test.cjs for the current sample data. Run
 Open the site with npm ci and npm run dev, or run npm run preview to serve an existing dist build. Use the localhost URL printed by Vite. Publish the contents of dist on a static HTTP host.
 
 - The homepage opens Properties directly with Find a home. Virtual tour opens the selected development. The Grove uses a three-scene photo tour with swipe, controls and optional playback.
-- Both Horizon cards on Home and Properties start at the tower selector. Choose a tower, floor and home. Shared flat URLs still open the selected plan.
+- On Properties the top Virtual tour opens the Horizon tower selector. The card buttons are shortcuts to sample plans. Terrace Home opens B–801 and Sunset Home opens B–802. Use the top breadcrumbs to change level, building or home.
 - Start at #/tour/horizon. Click a building, then a floor band, then a home in the 3D plan. The matching buttons support touch and keyboards. The model supports rotation, zoom, camera reset and a 2D fallback. Select the balcony for an illustrative terrace image.
 - A sample deep link is #/tour/horizon/B/8/2. Compare holds up to three choices in session storage. Share copies the current route, so share from a deployed website. Local file and localhost URLs only work on the same device.
 - Schedule a visit carries the example unit into the existing contact draft. Add verified sales contact details in inventory.ts to enable the existing WhatsApp or email handoff. This form does not reserve a unit.
